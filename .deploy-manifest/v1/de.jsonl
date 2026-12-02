@@ -1562,7 +1562,7 @@
 {"path":"de/jobs-in-st-gallen/schreiner-in-fur-klassische-schreinerarbeiten-wil-sg-st-gallen-sta-ch/","hash":"648ede41c9129ff5d08e70aab2218a871ab8f34a4007e6e02b3291cc8cb8ee5d","reuseHash":"828c240176248bc87a1253d8e9023b84e43690e8b22a21a19842c06f2f343ab4"}
 {"path":"de/jobs-in-st-gallen/schreiner-in-fur-kuchenmontage-mit-eigenem-montagefahrzeug-fachkraft-ch-gmbh-wil-sg/","hash":"511214a58f9a73c7b00ec26af1a1d28d59a900ecfbacd95c8d534af447ec268f","reuseHash":"c85bfb2d86e5036118aef35daa08f9ef16f76ab5f9625e7bfccabed8d680fe50"}
 {"path":"de/jobs-in-st-gallen/schreiner-in-fur-kuchenmontage-mit-eigenem-montagefahrzeug-wil-sg-st-gallen-sta-ch/","hash":"06cb1b258f671a1af8aa6d8cc8683756a98111d77fc4088dfeed74cc123f9ba1","reuseHash":"f8e733405e4c4b0926185659d74a0e699f0f66e279b5211418cedb9414c78a82"}
-{"path":"de/jobs-in-st-gallen/schreiner-in-fur-kuchenmontage-st-gallen-st-gallen-fachkraft-ch/","hash":"27359c3caa1641491846852fae8d277e3ee54f8d29961b26c0e3e039e18e8662","reuseHash":"0c7b7bf17bff4886fec12d1d56f1bac68882bfe7c28aef4884f46b5cce3d6b2c"}
+{"path":"de/jobs-in-st-gallen/schreiner-in-fur-kuchenmontage-st-gallen-st-gallen-fachkraft-ch/","hash":"0bb4ab37bdfb55c7804e80d2fd39a71c001f130f50a643149cba38a040de870f","reuseHash":"9920e2993efe007bf1d7f0a79cdfc543289cf8eba0dde8adf1be377d158cf4f4"}
 {"path":"de/jobs-in-st-gallen/schreiner-in-fur-kuchenmontage-wil-sg-st-gallen-fachkraft-ch/","hash":"2cc0690ac7c13ff04b37035d382b58b738cf775e1324e6e02a72a55c68c2b024","reuseHash":"23922c0c2ffcdaacbec9022ae26e6c1673a292d5b0ac59100804f7344434596c"}
 {"path":"de/jobs-in-st-gallen/schreiner-in-fur-kuchenmontage-wil-sg-st-gallen-stellentreff-ch/","hash":"804dff9bd24333019b9fc09024189b74e78402bf0a76272360e2340d183917b8","reuseHash":"9ddc2bdc2a1786b0a9fa3771270e2abfe2ed444b08403eda76c512d8c8afde2e"}
 {"path":"de/jobs-in-st-gallen/schreiner-in-fur-maschinenarbeiten-fachkraft-ch-gmbh-wil-sg/","hash":"9f677f508b752c51a9e4816893475c4306c2b27300acbabdd785c9f45a0ecb8f","reuseHash":"ccc83348232a20e9b5438eb46cef469851eda58c9094e7701edbb6b8d829981e"}
@@ -56761,6 +56761,7 @@
 {"path":"de/jobs-in-st-gallen/falegname-per-allestimenti-interni-e-lavori-di-assistenza-fachkraft-ch-gmbh-st-gallen","hash":"45a36c2425159f2b2fc088e8fc72b90cf865bdf42ddcd209316642b3af19b7b8"}
 {"path":"de/jobs-in-st-gallen/falegname-per-allestimenti-interni-personalizzati-fachkraft-ch-gmbh-gossau-st-gallen","hash":"1705fdbd6d942f6ab7c10b08d07aa62fc6622809bcfe0bbd24e8abb053d80edb"}
 {"path":"de/jobs-in-st-gallen/falegname-per-arredi-interni-veicoli-speciali-sta-personal-ag-wil-sg-st-gallen","hash":"ebc12e8291ae09a07a655653bab5acc5adc19f6e64c2fc606425ea830d14ceee"}
+{"path":"de/jobs-in-st-gallen/falegname-per-il-montaggio-di-cucine-fachkraft-ch-gmbh-st-gallen","hash":"e4a31478043271d09b99c2d1b9871f6e811fae5b3b8618c6fb89f80f5d3b55b1"}
 {"path":"de/jobs-in-st-gallen/falegname-per-il-montaggio-di-cucine-stellentreff-ag-wil-sg","hash":"506afd23c791d7a8dbcb81b3e3a2edd81660ba78c8cc62e2117e651418918c44"}
 {"path":"de/jobs-in-st-gallen/falegname-per-il-montaggio-e-l-allestimento-d-interni-fachkraft-ch-gmbh-st-gallen-st-gallen","hash":"41b0fa141f21e11be7ee6c2a1473464f3aaab476b3d080cfc0b19e0a88661f18"}
 {"path":"de/jobs-in-st-gallen/falegname-per-il-montaggio-e-l-allestimento-d-interni-stellenpartner-ag-wil-sg-st-gallen","hash":"16478ee813e0c1e877a4369d3ca9b72da0e19e9d66f2a9fe7b06b0e0aa206863"}
@@ -57582,7 +57583,6 @@
 {"path":"de/jobs-in-st-gallen/schmerzspezialist-ssipm-beleg-o-facharzt-thurklinik-niederuzwil","hash":"c520b0163cbdacd4af32606c77a1f1cfa3de18ef566235bff68f1f006c1e4af2"}
 {"path":"de/jobs-in-st-gallen/schnuppertag-detailhandelsfachfrau-mann-interdiscount-buch-sg","hash":"7f50783ec418415a920fb611b92a556f84dd3574c7f36ebb075db68186b21673"}
 {"path":"de/jobs-in-st-gallen/schreiner-in-per-fenstermontage-e-reparaturen-sta-personal-ag-wil-sg","hash":"8e7343ba8bc1de8f01a1ee5cb1f275da82bd0a6b45d0268e3a1a517f58fd7ebf"}
-{"path":"de/jobs-in-st-gallen/schreiner-in-per-kuchenmontage-fachkraft-ch-gmbh-st-gallen","hash":"03ae024ffe158950180e45960eed1d44071ba5cd8d7125e5ee845168d2fad8c3"}
 {"path":"de/jobs-in-st-gallen/schreiner-in-per-kuchenmontage-fachkraft-ch-gmbh-wil-sg","hash":"b3264297e49c54eb11722c53713a5a7cbaccb90a899aa41efbe0d58172eb25f1"}
 {"path":"de/jobs-in-st-gallen/seduta-di-guardia-m-f-a-su-richiesta-nei-salari-orali-kliniken-valens-st-gallen","hash":"cb6ce4f7748be715482b8e8e4b90ddceaba5175330c19b1ee08d962f2ac81b9d"}
 {"path":"de/jobs-in-st-gallen/segretariato-dei-dipendenti-mercoledi-giovedi-ven-psychiatrie-st-gallen-wil","hash":"5a1a5f600b8427581090fff8798e360cb0deb107f599666a8c5dd04059058add"}
@@ -58601,7 +58601,7 @@
 {"path":"de/jobs-in-st-gallen/suche-konzern-bellinzona/","hash":"7b4d13c0fedddebf457b5ffa22faf5b7a1de73cfe6008724f2f742bb62921a0a"}
 {"path":"de/jobs-in-st-gallen/suche-kranfuhrer-mit-suva-ausweis-m-w-yellowshark-ag/","hash":"cf670e4e29101149b64665f27817882463802fa8dabf887c86954304031f827e"}
 {"path":"de/jobs-in-st-gallen/suche-kranfuhrer-mit-suva-ausweis-m-w/","hash":"941360b21058011101295646203a2d44941c34bef6ec2b6e7b921648f6805321"}
-{"path":"de/jobs-in-st-gallen/suche-kuchen-st-gallen/","hash":"a526623c7c67ebcd3c6170ffca436b83c431e071b018b286e2b82e9c014d60fb"}
+{"path":"de/jobs-in-st-gallen/suche-kuchen-st-gallen/","hash":"e464a3b7908c2a71288990f867c5b51297547d55fb149a459eac6e6b5200d1f3"}
 {"path":"de/jobs-in-st-gallen/suche-kuchenchef-in/","hash":"fe6f393b0dc9f1da22dcbbecc10451ee6c287c55145fa33e81a0d9e304dc4830"}
 {"path":"de/jobs-in-st-gallen/suche-kundenberater-st-gallen/","hash":"b2f025104932c00204331d459e7f040cc98ad473cd90dd563d786b30863fa347"}
 {"path":"de/jobs-in-st-gallen/suche-kundenberater-versicherung-w-m-d-region-wil-helvetia-versicherungen/","hash":"bb1222f186883e3729c1afeaab08b072231ff4900528dca20a819bb286e1452e"}
